@@ -3,7 +3,7 @@
 
 package:
   name: r-gwidgets2tcltk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5939ab6b0b40fa7dd55f190f8706f5b0d1d68bda411e4f90cd78004e470056ca
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
